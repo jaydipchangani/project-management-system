@@ -6,6 +6,8 @@ The backend offers secure RESTful APIs with JWT authentication, and the frontend
 
 ---
 
+Live URL : https://project-management-frontend-alpha.vercel.app/login
+
 ## 📘 Overview
 
 This system is divided into two main parts:
